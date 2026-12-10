@@ -1,3 +1,7 @@
+configuration {
+click-to-exit: false; 
+}
+
 entry {
   placeholder: "Type here to search";
   placeholder-color: rgba(255,255,255,0.6);

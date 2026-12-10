@@ -76,3 +76,4 @@ xwayland-satellite
 yazi
 yt-dlp
 zoxide
+ttf-profont-nerd

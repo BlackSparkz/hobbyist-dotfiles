@@ -1,7 +1,11 @@
+configuration {
+click-to-exit: false; 
+}
+
 * {
 font: "Google Sans Flex 12";
 
-bg0:  #00000060;
+bg0:  #00000070;
 bg1:  #363636;
 bg2:  #f5f5f520;
 bg3:  #f5f5f540;
@@ -27,7 +31,7 @@ padding:  8px;
 
 inputbar {
 background-color: @bg2;
-margin:   48px calc( 50% - 200px );
+margin:   48px calc( 50% - 240px );
 padding:  10px 24px;
 spacing:  10px;
 border:         1px;
