@@ -32,6 +32,7 @@ kitty
 libnotify
 librewolf
 helium-browser-bin
+ladybird-bin
 localsend-bin
 mako
 mpv
