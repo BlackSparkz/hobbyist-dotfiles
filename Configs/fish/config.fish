@@ -59,6 +59,8 @@ alias tsl='sudo timeshift --list'
 alias timeshift='sudo timeshift-gtk'
 alias gparted='sudo -E gparted'
 alias ff='fastfetch'
+alias hyprland='start-hyprland'
+alias niri='niri-session'
 alias plasma='dbus-run-session startplasma-wayland'
 # ==============================
 # Network
