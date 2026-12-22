@@ -32,24 +32,17 @@ window#waybar {
   padding: 12px 0px;
 }
 
-#custom-arch:hover,
-#cpu:hover,
 #network:hover,
+#battery:hover,
 #bluetooth:hover,
 #pulseaudio:hover,
 #pulseaudio.microphone:hover,
-#pulseaudio.sink-muted:hover,
-#custom-powermenu:hover {
+#pulseaudio.sink-muted:hover {
   opacity: 0.6;
 }
 
-#custom-arch,
-#cpu,
 #clock,
 #mpris,
-#custom-menu,
-#tray,
-#privacy,
 #network,
 #bluetooth,
 #pulseaudio,
@@ -57,54 +50,46 @@ window#waybar {
 #pulseaudio.microphone,
 #backlight,
 #backlight-slider,
-#battery,
-#custom-powermenu {
+#battery {
   background-color: rgba(255, 255, 255, 0.15);
   color: @foreground;
   border-radius: 0px;
   padding: 6px 0;
   margin: 0px 6px 0px 6px;
 }
-#custom-menu {
-  padding: 2px 0;
+
+#clock {
+  border-radius: 24px;
 }
-#custom-arch,
-#custom-menu{
-  border-radius: 24px 24px 0px 0px;
-}
-#cpu,
-#custom-powermenu {
+
+#battery {
   border-radius: 0px 0px 24px 24px;
-  padding: 0px 0px 14px 0px;
+  padding: 0px 0px 12px 0px;
 }
-#custom-powermenu{
-  padding: 0px 0px 8px 0px;
-}
+
 #workspaces button {
   color: @foreground;
   padding: 0;
 }
+
 #workspaces button.active {
   color: @color2;
 }
-#tray,
+
 #mpris{
   font-size: 16px;
   padding: 12px 0;
   border-radius: 24px;
-}
-#tray{
-  margin: 0px 6px 4px 6px;
-}
-#privacy {
-  margin: 4px;
-  color: @color3;
 }
 
 #clock {
   color: @color4;
 }
 
+#network {
+  border-radius: 24px 24px 0px 0px;
+  padding: 12px 0px 0px 0px;
+}
 #mpris {
   color: @color3;
 }

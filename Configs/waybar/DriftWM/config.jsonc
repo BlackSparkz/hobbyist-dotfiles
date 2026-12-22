@@ -11,36 +11,20 @@
   "spacing": 0,
 
   "modules-left": [
-    "custom/arch",
-    "clock",
-    "cpu"
+    "clock"
   ],
 
   "modules-center": ["mpris"],
 
   "modules-right": [
-    "group/extras",
     "network",
     "bluetooth",
     "pulseaudio#microphone",
     "group/audio",
     "group/brightness",
-    "battery",
-    "custom/powermenu"
+    "battery"
   ],
 
-  "group/extras": {
-    "orientation": "inherit",
-    "drawer": {
-      "transition-duration": 400,
-      "children-class": "extras",
-      "transition-left-to-right": false
-    },
-    "modules": [
-      "custom/menu",
-      "tray"
-    ]
-  },
   "group/brightness": {
     "orientation": "inherit",
     "drawer": {
@@ -66,33 +50,9 @@
     ]
   },
 
-  "custom/arch": {
-      "format" : "󰣇",
-      "tooltip": false,
-      "tooltip-format": "App launcher",
-      "on-click": "pkill rofi || rofi -show drun",
-      "on-click-right": "foot"
-    },
-
-  "cpu": {
-    "format": "{icon}",
-    "format-icons": [
-      "<span size='28pt'>⠁</span>",
-      "<span size='28pt'>⠉</span>",
-      "<span size='28pt'>⠙</span>",
-      "<span size='28pt'>⠛</span>",
-      "<span size='28pt'>⠟</span>",
-      "<span size='28pt'>⠿</span>"
-    ],
-    "interval": 1,
-    "tooltip": true,
-    "tooltip-format": "CPU Frequency: {avg_frequency} GHz",
-    "on-click": "foot -e btop"
-  },
-
   "clock": {
     "interval": 1,
-    "format": "{:%H\n%M}",
+    "format": "{:%H\n%M\n%S}",
       "format-alt": "{:%d\n%m\n%y}",
         "tooltip-format": "<tt><small>{calendar}</small></tt>"
   },
@@ -114,17 +74,6 @@
     "on-click-middle": "playerctl previous",
     "player-icons": {"default": "  "},
     "status-icons": {"paused": "  "}
-  },
-
-  "custom/menu": {
-    "format": "<span size='18pt'>󰅃</span>",
-    "tooltip": false
-  },
-  "tray": {
-    "spacing": 16,
-    "reverse-direction": true,
-    "icon-size": 16,
-    "show-passive-items": false
   },
 
   "network": {
@@ -242,10 +191,5 @@
     "tooltip": true,
     "tooltip-format": "Charge: {capacity}%",
     "tooltip-format-charging": "Charging: {capacity}%"
-  },
-  "custom/powermenu": {
-    "format": "<span size='12pt'>⏻</span>",
-    "on-click": "wlogout",
-    "tooltip": false
   }
 }

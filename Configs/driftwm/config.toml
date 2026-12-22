@@ -171,8 +171,8 @@ default_mode = "minimal"        # decoration mode for windows without a rule.
                                     # focus indicator.
 
 [effects]
-blur_radius = 3                # number of Kawase down+up passes (default: 2)
-blur_strength = 1.0            # per-pass texel spread (default: 1.1)
+blur_radius = 4                # number of Kawase down+up passes (default: 2)
+blur_strength = 1.1            # per-pass texel spread (default: 1.1)
 animate_blur_fps = 20          # re-blur every frame when the wallpaper is animated
                                  # (expensive; default: false — blur is captured once and
                                  # only refreshed when geometry/camera/static bg change)
@@ -206,13 +206,14 @@ animate_blur_fps = 20          # re-blur every frame when the wallpaper is anima
 
 [background]
 # Three background types: "shader", "tile", "wallpaper". `path` is the source.
-type = "shader"
-path = "/usr/share/driftwm/wallpapers/animated/dense_clouds.glsl"
+# type = "shader"
+# path = "/usr/share/driftwm/wallpapers/animated/dense_clouds.glsl"
 
 # type = "tile"
-# path = "~/Wallpapers/a_beach_with_waves_and_rocks.jpg"
+# path = "~/Wallpapers/703591.png"
 
-# type = "wallpaper"
+type = "wallpaper"
+path = "~/Wallpapers/703591.png"
 # path = "~/Wallpapers/a_beach_with_waves_and_rocks.jpg"
 
 # type = "shader"
@@ -288,7 +289,7 @@ path = "/usr/share/driftwm/wallpapers/animated/dense_clouds.glsl"
   "Mod+Q" = "close-window"
   "Mod+R" = "spawn pkill waybar || waybar -c $HOME/.config/waybar/DriftWM/config.jsonc -s $HOME/.config/waybar/DriftWM/style.css &"
   "Mod+S" = "spawn pkill helium-browser || helium-browser"
-  "Mod+T" = "exec footclient"
+  "Mod+T" = "exec kitty"
 
 
   "Mod+W" = "none"
