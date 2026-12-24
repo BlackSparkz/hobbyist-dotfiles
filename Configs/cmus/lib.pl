@@ -1,11 +1,3 @@
-/home/blackspark/Music/Pritam, Mohit Chauhan, Antara Mitra - Bheegi Si Bhaagi Si.m4a
-/home/blackspark/Music/King - Maan Meri Jaan.m4a
-/home/blackspark/Music/Mitraz - Akhiyaan.m4a
-/home/blackspark/Music/Harshit Saxena - Hale Dil.m4a
-/home/blackspark/Music/DJ_GS_BABU - Tip_Tip_Barsa_Paani_2.0_Dj_Remix_Hard_Vibration_Edm_Remix_Instagram_Viral_Song_Dj_Gs_Babu.opus
-/home/blackspark/Music/Javed Ali - Deewana Kar Raha Hai.m4a
-/home/blackspark/Music/Ayushmann Khurrana - Mitti Di Khushboo.m4a
-/home/blackspark/Music/Laddi Chahal, Parmish Verma, Gurlej Akhtar - Rubicon Drill.m4a
 /home/blackspark/Music/Sami Khan, Zain Zohaib, Iqra Manzoor, Ustad Nusrat Fateh Ali Khan - BIBA SADA (From Abdullahpur Ka Devdas ).m4a
 /home/blackspark/Music/Kaka - Mitti De Tibbe.m4a
 /home/blackspark/Music/Saad Lamjarred, Shreya Ghoshal, Rajat Nagpal - Guli Mata.m4a
@@ -381,7 +373,6 @@
 /home/blackspark/Music/KK, Shreya Ghoshal - Teri Yaadon Mein.m4a
 /home/blackspark/Music/Udit Narayan, Alka Yagnik - Hamein Tumse Hua Pyar.m4a
 /home/blackspark/Music/Vishal Mishra, Kaushal Kishore - Zindagi Tere Naam.m4a
-/home/blackspark/Music/MONTAGEM CHAPADÃO DE CRACK  BEAT MATA NOIA - DJPH01.mp3
 /home/blackspark/Music/Shrey Singhal - Fallin for You.m4a
 /home/blackspark/Music/Shubh - WE ROLLIN.m4a
 /home/blackspark/Music/Anuradha Paudwal, Kumar Sanu - Tumhein Apna Banane Ki Kasam Khai Hai.m4a
