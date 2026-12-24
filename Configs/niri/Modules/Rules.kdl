@@ -78,6 +78,7 @@ window-rule {
   match app-id="Brave-origin"
   match app-id="brave-origin"
   match app-id="foot"
+  match app-id="kitty"
   match app-id="com.mitchellh.ghostty"
   match app-id="jetbrains-idea"
   match app-id="btop"
