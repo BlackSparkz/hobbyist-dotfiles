@@ -134,7 +134,7 @@ ForegroundVisited=155,89,182
 
 [General]
 AccentColor=193,131,76
-ColorSchemeHash=e848f04e962cfd2c75ca22df63bcc5e89e61604e
+ColorSchemeHash=9980f09638f2f885144ced7c6086ae56addf7c8c
 LastUsedCustomAccentColor=233,61,88
 TerminalApplication=foot
 TerminalService=foot.desktop
@@ -174,7 +174,7 @@ Sort directories first=true
 Sort hidden files last=false
 Sort reversed=false
 Speedbar Width=169
-View Style=DetailTree
+View Style=Simple
 
 [KShortcutsDialog Settings]
 Dialog Size=600,480

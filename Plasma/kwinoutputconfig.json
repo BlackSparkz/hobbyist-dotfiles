@@ -6,17 +6,10 @@
                 "allowDdcCi": true,
                 "allowSdrSoftwareBrightness": false,
                 "autoBrightnessCurve": [
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0
+                    [
+                        0,
+                        1
+                    ]
                 ],
                 "autoRotation": "InTabletMode",
                 "automaticBrightness": false,
@@ -24,8 +17,6 @@
                 "colorPowerTradeoff": "PreferEfficiency",
                 "colorProfileSource": "sRGB",
                 "connectorName": "eDP-1",
-                "customModes": [
-                ],
                 "detectedDdcCi": false,
                 "edidHash": "024a88bbf8d9292d3ffae6599764323e",
                 "edidIdentifier": "AUO 19097 0 1 2021 0",
@@ -36,10 +27,21 @@
                 "iccProfilePath": "",
                 "maxBitsPerColor": 0,
                 "mode": {
-                    "flags": 1,
-                    "height": 1080,
-                    "refreshRate": 60051,
-                    "width": 1920
+                    "cvt": {
+                        "clock": 166010,
+                        "flags": 10,
+                        "hdisplay": 1920,
+                        "hskew": 0,
+                        "hsyncEnd": 2076,
+                        "hsyncStart": 2028,
+                        "htotal": 2120,
+                        "vdisplay": 1080,
+                        "vscan": 0,
+                        "vsyncEnd": 1100,
+                        "vsyncStart": 1090,
+                        "vtotal": 1304
+                    },
+                    "flags": 1
                 },
                 "overscan": 0,
                 "rgbRange": "Automatic",

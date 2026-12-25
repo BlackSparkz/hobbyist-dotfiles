@@ -259,5 +259,5 @@ Scale=1
 [org.kde.kdecoration2]
 ButtonsOnLeft=
 ButtonsOnRight=IAX
-library=org.kde.kwin.aurorae.v2
-theme=__aurorae__svg__MacSequoia-Light
+library=org.kde.breeze
+theme=Breeze

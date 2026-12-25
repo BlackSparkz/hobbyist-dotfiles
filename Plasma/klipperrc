@@ -1,7 +1,7 @@
 [General]
-IgnoreImages=false
-IgnoreSelection=false
 MaxClipItems=100
+SaveImages=true
+SaveSelection=true
 SyncClipboards=true
 TimeoutForActionPopups=20
 Version=6.7.5
